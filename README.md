@@ -25,7 +25,7 @@ The first time your agent calls it, a browser tab opens. You sign in with Google
 | Gemini CLI | `gemini extensions install https://github.com/awesomemotive/tileset-mcp`, or `gemini mcp add --scope user --transport http tileset https://app.tileset.com/mcp`. Run `/mcp auth tileset` if no tab opens |
 | Kiro | Powers, Add Custom Power, Import power from GitHub, then paste `https://github.com/awesomemotive/tileset-mcp` |
 | Cline | Ask Cline to install TileSet from this repo. It follows [llms-install.md](llms-install.md) |
-| Lovable | Chat connectors, add a custom MCP server with the URL above and choose OAuth |
+| Lovable | Connectors, Add custom, MCP server. Paste the URL above, keep OAuth and press Add & authorize |
 | Anything else | `npx @tileset/cli@0.2.1 setup` adds TileSet to Claude Code, or prints the setting to paste for Cursor, Windsurf and others |
 
 Clients that can't do the browser sign-in can send an API key instead: create one under **Agents & API** in the [TileSet dashboard](https://app.tileset.com) and send it as `Authorization: Bearer <key>`.
