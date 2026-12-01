@@ -53,6 +53,16 @@ The agent connects the source, builds the widget, gives you the snippet (or plac
 
 The full list, with every argument: [What an agent can do](https://tileset.com/docs/mcp-tools/).
 
+## What the tools can change
+
+Most tools only read or add. The ones below publish, delete, spend credits or change access. Their MCP annotations say which tools write and which delete, so your client can ask you first.
+
+- **Publish:** `create_bio_page` puts a public Link in bio page online, and `update_bio_page` changes the live page within a minute. `setup_widget`, `create_widget` and `update_widget` change what shows wherever that widget's snippet is on your site. Testimonials added with `add_testimonials` don't go live: they wait for your approval in the dashboard.
+- **Delete:** `delete_widget`, `delete_source` (with the widgets built only on it), `delete_bio_page` and `delete_source_webhook` remove things for good, and can't be undone. A page that embeds a deleted widget shows nothing in its place.
+- **Spend credits:** `update_source_now` spends credits to update a source right away, and `update_source` can change how many credits a source uses each month. `set_credit_limits` sets or removes your monthly credit cap. No tool buys a plan, buys credits or charges a card: that only happens in the dashboard.
+- **Change access:** `connect_source` gives you a sign-in link for Instagram or Facebook, and nothing connects until you approve it in your browser. `create_source_webhook` creates or replaces a secret address that updates one source (and spends its credits) when anyone holding it calls it. `delete_source_webhook` turns that address off.
+- **Send:** no tool sends email or messages to anyone, and no tool posts to your social accounts.
+
 ## What the agent never sees
 
 An agent sets up and runs your widgets, but it never reads your content. No tool returns a post or a review, or its words, names, pictures or links. It gets a TileSet key for your account's widgets and sources, never your platform passwords or tokens. You see your content in the dashboard, and your visitors see it in the widget.

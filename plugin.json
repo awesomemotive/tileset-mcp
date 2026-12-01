@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tileset",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Instagram and Facebook posts, Google reviews, YouTube videos and more as live feeds on any website, set up by your agent through the hosted TileSet MCP server.",
   "author": {
     "name": "Smash Balloon, LLC",

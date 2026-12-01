@@ -32,6 +32,6 @@ TileSet shows live feeds and reviews on any website through one script tag and o
 - No `useEffect`, component or loader is needed. The script, loaded once, mounts every widget div on the page, including ones added later.
 - You never get the content itself. Choose a layout from the counts `describe_source_content` gives, then check the preview.
 - Testimonials you add with `add_testimonials` wait for the owner's approval in the dashboard.
-- Destructive tools (`delete_widget`, `delete_source`, `delete_bio_page`) need the user's clear go.
+- Destructive tools (`delete_widget`, `delete_source`, `delete_bio_page`, `delete_source_webhook`) need the user's clear go. So do tools that spend credits (`update_source_now`, a faster `update_source`), change the credit cap (`set_credit_limits`), publish a Link in bio page (`create_bio_page`, `update_bio_page`) or create a webhook address (`create_source_webhook`).
 
 More: https://tileset.com/docs/mcp-tools/ and https://tileset.com/llms.txt
