@@ -81,8 +81,9 @@ There's no server code here, because the server is hosted. These are the files e
 
 | File | For |
 |---|---|
-| `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `.mcp.json` | Claude Code plugin and marketplace |
-| `skills/tileset/SKILL.md` | The TileSet skill, which tells an agent when and how to use the tools (Claude Code and Kiro) |
+| `claude-code/` | Claude Code plugin: its manifest, icon, server, a copy of the skill and its own README. This folder is what goes to the Claude plugin directory. Keep its README and skill free of code blocks, commands and web addresses, which the directory refuses, and update its tool list when a tool changes |
+| `.claude-plugin/marketplace.json` | Claude Code marketplace for this repo, pointing at `claude-code/` |
+| `skills/tileset/SKILL.md` | The TileSet skill, which tells an agent when and how to use the tools (Kiro; Claude Code uses the copy in `claude-code/skills/`, so change both together) |
 | `plugin.json`, `mcp.json` | Agent Plugins format (Kiro powers and other Agent Plugins clients) |
 | `gemini-extension.json`, `GEMINI.md` | Gemini CLI extension |
 | `llms-install.md` | Install steps for Cline and other agents that install from a README |
