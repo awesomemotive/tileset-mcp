@@ -28,7 +28,7 @@ The first time your agent calls it, a browser tab opens. You sign in with Google
 | Lovable | Connectors, Add custom, MCP server. Paste the URL above, keep OAuth and press Add & authorize |
 | Anything else | `npx @tileset/cli@0.2.1 setup` adds TileSet to Claude Code, or prints the setting to paste for Cursor, Windsurf and others |
 
-Clients that can't do the browser sign-in can send an API key instead: create one under **Agents & API** in the [TileSet dashboard](https://app.tileset.com) and send it as `Authorization: Bearer <key>`.
+Clients that can't do the browser sign-in can send an API key instead: create one under **Agents** in the [TileSet dashboard](https://app.tileset.com) and send it as `Authorization: Bearer <key>`.
 
 Step-by-step guides for each client: [Connect an AI agent](https://tileset.com/docs/connect-an-agent/).
 

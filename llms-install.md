@@ -24,7 +24,7 @@ TileSet is a hosted, remote MCP server. There is nothing to download, build or r
    With the Cline CLI, the same thing in one line: `cline mcp add tileset https://app.tileset.com/mcp --transport http --yes`
 
 2. Connect. If the client supports OAuth, a browser tab opens for the user to sign in and approve. In the Cline CLI, `cline mcp` has an Authorize OAuth action if no tab opens.
-3. If the client can't do the browser sign-in, ask the user to create an API key under **Agents & API** in the TileSet dashboard (https://app.tileset.com). Add it as a header, and keep it out of any file that's committed or shared:
+3. If the client can't do the browser sign-in, ask the user to create an API key under **Agents** in the TileSet dashboard (https://app.tileset.com). Add it as a header, and keep it out of any file that's committed or shared:
 
    ```json
    {
